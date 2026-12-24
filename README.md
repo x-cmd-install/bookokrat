@@ -14,14 +14,14 @@ x install bookokrat
 
 ## Code insight
 
-Total: **123,177** lines of code across **292** files in the top 5 languages.
+Total: **126,199** lines of code across **295** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 100,831 | 3,866 | 11,707 | 161 |
-| Svg | 15,818 | 0 | 301 | 109 |
+| Rust | 103,511 | 3,893 | 12,036 | 162 |
+| Svg | 16,115 | 0 | 307 | 111 |
 | Sh | 2,895 | 577 | 393 | 11 |
-| Python | 1,839 | 227 | 320 | 5 |
+| Python | 1,884 | 227 | 323 | 5 |
 | Tex | 862 | 40 | 197 | 6 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **123,177** lines of code across **292** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.3.14` (2026-10-17)
-- **Last commit**: 2026-11-11
+- **Last commit**: 2026-12-24
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,349 · **Forks**: 82 · **Open issues**: 134 · **Contributors**: 22
+- **Stars**: 1,351 · **Forks**: 82 · **Open issues**: 135 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 66 · **Open PRs**: 15 · **Closed issues**: 88 · **Open issues**: 46 · **Commits**: 708
+- **Releases**: 20 · **Merged PRs**: 72 · **Open PRs**: 12 · **Closed issues**: 91 · **Open issues**: 44 · **Commits**: 724
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 3 | 0 | 3 | 0 |
-| last60d | 2026-10-24 | 0 | 1 | 5 | 0 | 8 | 1 |
-| 90d | 2026-09-24 | 2 | 5 | 5 | 4 | 12 | 19 |
-| last180d | 2026-06-26 | 2 | 13 | 8 | 10 | 15 | 43 |
-| 360d | 2025-12-28 | 18 | 64 | 12 | 84 | 45 | 359 |
-| last720d | 2025-01-02 | 20 | 66 | 15 | 88 | 46 | 708 |
+| 30d | 2026-11-24 | 0 | 5 | 1 | 2 | 2 | 9 |
+| last60d | 2026-10-25 | 0 | 6 | 3 | 3 | 6 | 10 |
+| 90d | 2026-09-25 | 2 | 10 | 3 | 7 | 10 | 28 |
+| last180d | 2026-06-27 | 2 | 19 | 4 | 13 | 13 | 53 |
+| 360d | 2025-12-29 | 18 | 70 | 9 | 87 | 43 | 369 |
+| last720d | 2025-01-03 | 20 | 72 | 12 | 91 | 44 | 724 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bookokrat lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:53:23Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:14:05Z._
