@@ -38,22 +38,22 @@ Total: **126,199** lines of code across **295** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,352 · **Forks**: 82 · **Open issues**: 135 · **Contributors**: 24
+- **Stars**: 1,353 · **Forks**: 82 · **Open issues**: 135 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 72 · **Open PRs**: 12 · **Closed issues**: 90 · **Open issues**: 45 · **Commits**: 724
+- **Releases**: 20 · **Merged PRs**: 72 · **Open PRs**: 14 · **Closed issues**: 90 · **Open issues**: 45 · **Commits**: 724
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 5 | 1 | 1 | 3 | 9 |
-| last60d | 2026-10-26 | 0 | 6 | 3 | 2 | 7 | 10 |
-| 90d | 2026-09-26 | 2 | 10 | 3 | 6 | 11 | 28 |
-| last180d | 2026-06-28 | 2 | 19 | 4 | 12 | 14 | 53 |
-| 360d | 2025-12-30 | 18 | 70 | 9 | 86 | 44 | 369 |
-| last720d | 2025-01-04 | 20 | 72 | 12 | 90 | 45 | 724 |
+| 30d | 2026-11-26 | 0 | 5 | 3 | 1 | 3 | 9 |
+| last60d | 2026-10-27 | 0 | 6 | 5 | 2 | 7 | 10 |
+| 90d | 2026-09-27 | 2 | 10 | 5 | 6 | 11 | 28 |
+| last180d | 2026-06-29 | 2 | 19 | 6 | 12 | 14 | 53 |
+| 360d | 2025-12-31 | 18 | 70 | 11 | 86 | 44 | 369 |
+| last720d | 2025-01-05 | 20 | 72 | 14 | 90 | 45 | 724 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for bookokrat lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:14:11Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:50:36Z._
